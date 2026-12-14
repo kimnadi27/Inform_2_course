@@ -1,0 +1,10 @@
+operation;code;quantity
+receive;INV-001;70
+issue;INV-001;30
+issue;INV-001;1
+receive;INV-003;45
+receive;INV-004;12
+issue;INV-004;5
+issue;INV-009;1
+receive;INV-002;0
+receive;INV-002;abc

@@ -1,0 +1,7 @@
+channel;recipient;text
+EMAIL;roman@example.org;Заказ согласован
+SMS;+79991234567;Заказ готов
+INTERNAL;roman;Внутреннее сообщение
+PUSH;device-token-12345678;Заявка согласована
+PUSH;bad;Ошибка токена
+UNKNOWN;roman;Неизвестный канал
